@@ -60,9 +60,6 @@ The game uses browser LocalStorage for locally stored game data. This means prog
 
 Clearing the browser's site data may remove locally stored progress.
 
-## Hackathon
-
-SHIFT is also being developed and presented as a project for **FirstCommit Hackathon 2026**. This repository is the public source-code home for the project.
 
 ## Developer
 
