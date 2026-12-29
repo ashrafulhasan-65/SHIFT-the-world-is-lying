@@ -1,135 +1,90 @@
 # SHIFT — The World Is Lying
 
-### A 3D Deception Racing Game
+<p align="center">
+  <strong>A 3D deception-racing adventure for the browser</strong><br>
+  <a href="https://ashrafulhasan-65.github.io/SHIFT-the-world-is-lying/">Play SHIFT</a>
+  ·
+  <a href="https://github.com/ashrafulhasan-65/SHIFT-the-world-is-lying">View source</a>
+</p>
 
-**FirstCommit Hackathon 2026**
+---
 
-SHIFT is a browser-based 3D racing and
-adventure game built with HTML, JavaScript,
-and Three.js.
+## About
 
-The game challenges players to navigate
-through deceptive roads, complete missions,
-unlock vehicles, and explore different regions.
+**SHIFT — The World Is Lying** is a browser-based 3D racing and adventure game built with HTML, CSS, JavaScript, and Three.js.
 
-## 🎮 Project Overview
+The world is designed to keep players questioning the route ahead. Explore different regions, take on missions, discover deceptive paths, and build up a collection of vehicles as you progress.
 
-SHIFT combines 3D driving, exploration,
-missions, and deception mechanics.
+## Play the Game
 
-Players must identify fake routes, avoid
-traps, complete challenges, and earn rewards.
+**[▶ Play SHIFT — Live Demo](https://ashrafulhasan-65.github.io/SHIFT-the-world-is-lying/)**
 
-## ✨ Features
+The game is published through GitHub Pages. It is designed for modern desktop and mobile browsers. An internet connection is needed to load externally hosted libraries and fonts.
 
-- 3D browser-based gameplay
-- 100 missions across 10 regions
-- 7 vehicle types
+## Game Features
+
+- **3D browser gameplay** powered by Three.js
+- **100 missions** across **10 regions**
+- **7 vehicle types** to discover and use
 - Vehicle upgrades and customization
-- Deception and hidden-route mechanics
+- Deceptive routes and hidden-path mechanics
 - Garage and vehicle collection
-- Credits and Mind Points
-- Procedural engine sounds
+- In-game Credits and Mind Points
+- Procedurally generated engine audio
 - Original synthesized music
-- Mobile and desktop controls
-- Responsive interface
+- Responsive interface with mobile and desktop controls
 
-## 🛠️ Technologies
+## Technology
 
-- HTML5
-- CSS3
-- JavaScript
-- Three.js
-- Web Audio API
-- LocalStorage
+| Technology | Role |
+| --- | --- |
+| HTML5 | Game structure |
+| CSS3 | Interface and visual styling |
+| JavaScript | Game logic and interactions |
+| Three.js | 3D rendering |
+| Web Audio API | Procedural audio and synthesized sound |
+| LocalStorage | Local browser data |
 
-## 🚀 Play Online
+## Run Locally
 
-**Live Demo:** https://ashrafulhasan-65.github.io/SHIFT-the-world-is-lying/
+1. Download this repository or clone it:
+   `git clone https://github.com/ashrafulhasan-65/SHIFT-the-world-is-lying.git`
+2. Open the project folder.
+3. Open `index.html` in a modern browser.
 
-The game is published with GitHub Pages. Open the link in a modern browser.
+A local web server is not required for the current single-page build. The browser needs internet access to retrieve the externally hosted Three.js library and fonts.
 
-## 🚀 Run Locally
+## Progress and Save Data
 
-1. Download or clone this repository.
-2. Open `index.html` in a modern browser.
-3. Start the game.
-4. Select a vehicle.
-5. Complete missions and explore the world.
+The game uses browser LocalStorage for locally stored game data. This means progress is associated with the browser and device being used; it is not a cloud-save or account-sync system.
 
-No server is required for local gameplay.
+Clearing the browser's site data may remove locally stored progress.
 
-## 🏆 FirstCommit Hackathon
+## Hackathon
 
-This repository is being used for my
-FirstCommit Hackathon 2026 submission.
+SHIFT is also being developed and presented as a project for **FirstCommit Hackathon 2026**. This repository is the public source-code home for the project.
 
-### Development During the Hackathon
+## Developer
 
-This section documents the new work
-completed during the hackathon.
-
-New features:
-- [Add the actual new feature]
-- [Add another feature, if completed]
-
-Development process:
-- [Describe your actual work]
-- [Explain the challenges you faced]
-- [Describe what you learned]
-
-Only work actually completed during
-the hackathon will be listed here.
-
-## 🧠 Learning Journey
-
-Through this project, I am exploring:
-
-- 3D game development
-- JavaScript programming
-- Game mechanics and interaction
-- Browser-based game optimization
-- Git and GitHub collaboration
-- Debugging and problem-solving
-
-## 🤖 AI Disclosure
-
-AI tools may have been used during
-development for brainstorming,
-debugging, learning, or assistance.
-
-The actual tools and their contributions
-will be disclosed accurately.
-
-## 📸 Screenshots and Demo
-
-Live Demo:
-https://ashrafulhasan-65.github.io/SHIFT-the-world-is-lying/
-
-Gameplay Video:
-[Add your demo video URL]
-
-## 📦 Repository
-
-GitHub:
-https://github.com/ashrafulhasan-65/SHIFT-the-world-is-lying
-
-## 👨‍💻 Developer
-
-Ashraful Hasan Rafsan
-
+**Ashraful Hasan Rafsan**  
 Bangladesh
 
-## 📜 Credits
+## Credits
 
-Three.js:
-https://threejs.org/
+- [Three.js](https://threejs.org/) — 3D JavaScript library
+- [Google Fonts](https://fonts.google.com/) — typography
 
-All third-party assets, libraries,
-and resources should be credited here.
+Third-party libraries and services remain the property of their respective owners.
 
-## 📄 License
+## Copyright and Usage
 
-This project is owned by its author.
-Please contact the author for licensing
-and commercial use.
+© 2026 Ashraful Hasan Rafsan. All rights reserved.
+
+This repository is public for viewing and evaluation. Public visibility does not grant permission to copy, redistribute, modify, or commercially use the game or its source code. For permission or licensing enquiries, contact the author through GitHub.
+
+---
+
+<p align="center">
+  <strong>SHIFT — The World Is Lying</strong><br>
+  <a href="https://ashrafulhasan-65.github.io/SHIFT-the-world-is-lying/">Enter the game</a>
+</p>
